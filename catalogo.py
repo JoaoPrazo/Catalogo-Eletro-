@@ -134,6 +134,11 @@ def listar_produtos():
 
 def buscar_por_nome(nome):
     encontrado = False
+    nome = nome.strip()
+
+    if nome == "":
+        print("Digite um nome para realizar a busca.")
+        return
 
     for produto in produtos:
         if nome.lower() in produto["nome"].lower():
